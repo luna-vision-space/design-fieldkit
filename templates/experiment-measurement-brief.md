@@ -1,56 +1,51 @@
-# Experiment & measurement brief
+# Experiment and measurement brief
 
-**Use:** align product, design and marketing before changing a journey, landing page or acquisition campaign. Decide how you will learn before you see the results.
+Write the plan before collecting results. Use it to distinguish what is known from what a design or marketing change is expected to improve.
 
-| Field | Proposed plan |
-|---|---|
-| Audience / user need | |
-| Journey stage and channel | |
-| Current experience and baseline evidence | |
-| Hypothesis (change → behavior → expected value) | |
-| Primary metric and denominator | |
-| Guardrails (e.g. errors, complaints, accessibility) | |
-| Segments / exclusions | |
-| Measurement window and stopping rule | |
-| Decision owner | |
+Owner / decision date:  
+Audience / journey / source:  
+Problem and baseline evidence:  
+Proposed change:  
+Expected behavior and why:  
 
-## Instrumentation plan
+## 1. Define the readout
 
-| Event | Trigger and data source | Allowed properties | Verify in test | Owner |
-|---|---|---|---|---|
-| | | | | |
+| Metric | Definition, denominator and unit | Data source | Decision criterion |
+|---|---|---|---|
+| Primary outcome | | | |
+| User-experience guardrail | | | |
+| Business / operational guardrail | | | |
 
-Use the platform's recommended event names where their definitions match your behavior. A successful form submission is different from a clicked submit button. Record the unit of analysis (e.g. unique session, user or order), avoid personal information, and verify consent and applicable privacy requirements.
+Assignment (randomized test, qualitative study, comparison or other):  
+Eligibility and exclusions:  
+Measurement window / pre-set stopping rule:  
+Required sample or qualitative recruitment plan:  
+Risks / confounders:  
 
-## Campaign tags
+## 2. Agree on event semantics
 
-For campaign traffic, define source, medium, campaign and creative identifiers consistently. Example with a fictional campaign:
+| Event | Exactly when it fires | Allowed properties | QA plan |
+|---|---|---|---|
+| | | | |
 
+A submitted form, an accepted server response and a confirmed task completion are different states. Map each event to the relevant product behavior rather than treating a click as success. Use supported platform event definitions when they match the behavior. Do not put personal information in events, properties or campaign URLs.
+
+For an acquisition campaign, document the source / medium / campaign / creative naming convention separately. For example:  
 `https://example.com/?utm_source=newsletter&utm_medium=email&utm_campaign=studio_open_day&utm_content=hero_a`
 
-Do not put a person's name, email, ID or research notes into tags.
+## 3. Report what happened
 
-## Interpretation example (hypothetical, not a measured result)
+| Measure | Baseline | Candidate | Difference and uncertainty |
+|---|---|---|---|
+| Primary | Not measured | Not measured | |
+| Guardrail | Not measured | Not measured | |
 
-**Hypothesis:** making the service outcome more explicit near the main CTA helps qualified visitors decide whether to enquire.
+Decision: ship / iterate / stop / inconclusive  
+What we learned:  
+Limitations / remaining question:  
+Next experiment:  
 
-**Primary metric:** sessions with at least one confirmed enquiry / eligible landing-page sessions.  
-**Guardrails:** form error rate, unusable mobile layouts, accessibility issues, proportion of enquiries matching the service.  
-**Design:** compare a baseline and candidate under comparable traffic conditions. If traffic is insufficient for a meaningful randomized test, use a qualitative usability study to guide iteration instead; do not present it as statistically proven lift.
+Keep an inconclusive result if the evidence isn't sufficient. A small qualitative test can expose confusion but is not proof of statistical conversion lift.
 
-## Readout
+See [Measurement references](../REFERENCES.md#web-experience-and-marketing) and the [worked example](../examples/newsletter-signup.md).
 
-| Measure | Baseline | Candidate | Difference / uncertainty | Interpretation |
-|---|---|---|---|---|
-| Primary | | | | |
-| Guardrail | | | | |
-
-**Decision:** ship / iterate / stop / inconclusive.  
-**What changed our understanding:** ___  
-**Limitations and next experiment:** ___
-
-## Further reading
-
-- [GOV.UK Measuring success](https://www.gov.uk/service-manual/measuring-success)
-- [GA4 recommended events](https://support.google.com/analytics/answer/9267735)
-- [Campaign URL parameters](https://support.google.com/analytics/answer/10917952)

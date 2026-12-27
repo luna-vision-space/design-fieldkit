@@ -1,50 +1,52 @@
 # Experience release checklist
 
-**Use:** before design handoff or deployment. Mark `pass`, `fail`, `not checked`, or `not applicable` for each relevant item. A failed critical path must have a named owner and an explicit release decision. This is a practical review, not a WCAG conformance certificate.
+Record the build, environment and date first. Mark checked items as complete only if verified on that build; use `N/A` for excluded scenarios, with a reason. A Figma review is not a review of the running release.
 
-## 01 — Task logic & state coverage
+Build / environment:  
+Reviewer / date:  
+Critical task(s):  
+Device, viewport, locale, assistive technology:  
 
-- [ ] Critical user tasks work from entry to confirmation; names and status are consistent.
-- [ ] Loading, empty, error, success and disabled states are understandable.
-- [ ] Back, refresh, retry, duplicate actions, expired sessions and intermittent connections have intentional behavior where relevant.
-- [ ] Confirmation is tied to the real business state, not just button press.
-- [ ] Each role sees only appropriate information and actions; irreversible actions explain consequences.
+## Task and recovery
 
-## 02 — Inclusive interaction
+- [ ] Entry, completion and confirmation work for the critical journey.
+- [ ] Loading, empty, disabled, success, error and retry states explain what users can do next.
+- [ ] Refresh, back, retry and re-submission don't lose intended input or repeat irreversible actions.
+- [ ] A successful UI state reflects the confirmed business state, not just a click.
+- [ ] Role-specific permissions and clear destructive-action confirmation work where applicable.
 
-- [ ] Test with keyboard alone: logical focus, visible focus, no traps, expected escape behavior.
-- [ ] Verify meaningful names, labels and status messages with an assistive technology check.
-- [ ] Check contrast of actual text, controls and focus states against applicable WCAG criteria.
-- [ ] Test text resizing, mobile reflow, long translations and touch targets.
-- [ ] Motion is nonessential or has a safe reduced-motion equivalent; audio is not required to understand the interaction.
+## UI and accessibility
 
-## 03 — Design system & implementation
+- [ ] Keyboard can reach and operate relevant controls; focus is visible and returns to the right place.
+- [ ] Labels, names, headings, field errors and status announcements work with assistive technology.
+- [ ] Check text and controls against applicable contrast criteria, and verify actual target sizes.
+- [ ] Test mobile reflow, text resize, long translated strings and reduced motion.
+- [ ] Essential content remains available without animation, hover or audio.
 
-- [ ] Tokens and component variants correspond to actual states and have documented exceptions.
-- [ ] Mobile, desktop, localized and dense-content examples are included in handoff.
-- [ ] Design QA covers the running build, not just a static mockup.
-- [ ] Performance budgets are defined and actual Web Vitals are checked where available; lab and field data are labeled separately.
+## System and handoff
 
-## 04 — Measurement & privacy
+- [ ] Tokens, component states and exceptions agree with the design specification.
+- [ ] Verify empty, dense and localized content on the target devices.
+- [ ] Compare the running build against the approved design and behavior.
+- [ ] Check the agreed performance budget; label lab data separately from field data.
 
-- [ ] Verify intended success/failure events in a test environment; avoid duplicate events.
-- [ ] Obtain required privacy and consent review; do not transmit personal data in event names, properties or URLs.
-- [ ] Ensure fallback and recovery are measured when relevant; don't interpret missing data as success.
+## Events and privacy
 
-## Record
+- [ ] Trigger and confirm intended events in a test environment; retry or re-entry doesn't double-count.
+- [ ] Consent and retention have appropriate review. No personal identifiers in event properties or URLs.
+- [ ] Failures and recoveries can be detected where needed.
 
-| Scenario / viewport / locale | Expected | Observed | Evidence | Status | Owner |
+## Review log
+
+| Scenario | Expected | Observed | Evidence / ticket | Severity | Owner |
 |---|---|---|---|---|---|
-| | | | | Not checked | |
+| | | Not checked | | | |
 
-**Release decision:** go / fix and retest / defer  
-**Accepted risks:** ___  
-**Verification date and build:** ___
+Severity guide: **block** means an essential task, safety, security or privacy expectation fails; **fix** means a non-blocking issue with an identified owner; **note** means an observation for later.
 
-## Further reading
+Release decision: go / fix & recheck / defer  
+Unverified items or accepted risks:  
+Follow-up owner:  
 
-- [WCAG quick reference](https://www.w3.org/WAI/WCAG22/quickref/)
-- [WAI easy checks](https://www.w3.org/WAI/test-evaluate/preliminary/)
-- [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/)
-- [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion)
-- [Web Vitals](https://web.dev/articles/vitals)
+This checklist is a first review, not an accessibility conformance report. See the [accessibility and web references](../REFERENCES.md#systems-and-accessibility), or the fictional [worked example](../examples/newsletter-signup.md).
+

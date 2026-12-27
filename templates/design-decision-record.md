@@ -1,44 +1,49 @@
 # Design decision record
 
-**Use:** one record per important decision, ideally before final design. It turns a case study into an evidence trail rather than a gallery of polished screens. Keep internal links private; use anonymised summaries or synthetic examples in any public version.
+Copy this file when a decision needs an explanation. Update it rather than quietly rewriting the reasoning after implementation.
 
-| Field | Your notes |
-|---|---|
-| Decision / ID | |
-| Date and owner | |
-| User job and current friction | |
-| Product objective and constraints | |
-| What we observed (source, date, sample) | |
-| What we infer (and confidence) | |
-| What remains unknown | |
-| Success and failure criteria | |
+Decision ID:  
+Date / owner:  
+Status: draft / proposed / accepted / revisited  
+Design / evidence links:  
 
-## Compare alternatives
+## 1. What needs to change?
 
-| Option | User value | Implementation / operational cost | Risks and unknowns | Evidence | Verdict |
-|---|---|---|---|---|---|
-| Keep current approach | | | | | |
-| Option A | | | | | |
-| Option B | | | | | |
+User task and current friction:  
+Product constraint or objective:  
+Scope and exclusions:  
 
-**Decision:** ___  
-**Trade-off accepted and why:** ___  
-**What would change our mind:** ___
+| Evidence | How we know | Confidence / limitation |
+|---|---|---|
+| Observation, data or constraint | Source and date | |
+| Inference or hypothesis | Assumption / reason | |
+| Unknown | What we still need to check | |
 
-## Verify and close the loop
+## 2. Options and criteria
 
-- [ ] Link the baseline flow / discovery artifact.
-- [ ] Link exploration and the chosen version; show at least one meaningful alternative.
-- [ ] Define the smallest test and what would count as failure.
-- [ ] Record the actual observation and its limitations; separate qualitative findings from measured outcomes.
-- [ ] Confirm design status: draft / tested / handed off / released / measured. Do not equate handoff with launch.
-- [ ] Record follow-up owner and date.
+Agree the criteria before choosing an option. Include the current experience as a baseline where one exists.
 
-## Example (hypothetical; not client evidence)
+| Criterion | Current approach | Candidate A | Candidate B |
+|---|---|---|---|
+| User effort / clarity | | | |
+| Delivery or operational cost | | | |
+| Failure and recovery risks | | | |
+| Other project-specific criterion | | | |
 
-A fictional newsletter signup page has several optional fields and users may mistype an email address. Option A checks every field only after submission; option B identifies an invalid address when the user leaves that field, preserves the other entries, and keeps final validation at submission. Option B may reduce repeated corrections, but premature errors can distract people who are still typing. Next step: test whether users notice the error, correct it, and finish the form using both keyboard and touch. No result is claimed before the test.
+Decision:  
+Why this option over the nearest alternative:  
+What we accept or defer:  
+What would make us reverse the decision:  
 
-## Further reading
+## 3. Check the decision
 
-- [GOV.UK user research](https://www.gov.uk/service-manual/user-research)
-- [Moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+Smallest credible test:  
+Expected observation / failure criterion:  
+Observed result (or not yet tested):  
+Limitations:  
+Next step / owner / due date:  
+
+Delivery status: exploration / prototyped / handed off / released / measured. Indicate the actual evidence for the selected status. Handoff is not release.
+
+See the fictional [newsletter signup example](../examples/newsletter-signup.md) and the [research references](../REFERENCES.md#research-and-decisions).
+
