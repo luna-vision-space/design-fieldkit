@@ -47,3 +47,7 @@ The templates are original working aids, not compliance certificates or claims o
 **Русский:** Практические шаблоны для продуктовых решений, UX-проверки перед релизом и измерения результатов.
 
 [Explore Luna Space](https://luna-space-vision.vercel.app/en/) · [Selected work](https://luna-space-vision.vercel.app/en/work/)
+
+## License
+
+Original templates and documentation © 2026 Seol Luna — Luna Space Design Lab, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Reuse and adapt them with attribution, a link to the license, and an indication of changes. Linked third-party resources retain their own licenses and terms.
